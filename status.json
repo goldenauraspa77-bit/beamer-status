@@ -1,6 +1,6 @@
 {
-  "status": "ok",
-  "title": "",
-  "message": "",
-  "affected": []
+  "status": "maintenance",
+  "title": "Scheduled maintenance",
+  "message": "Withdrawals are temporarily unavailable.",
+  "affected": ["withdrawals"]
 }
